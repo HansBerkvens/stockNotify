@@ -23,7 +23,7 @@ for s in STOCKS:
 
         explanation = s.explanation if s.explanation else ''
 
-        sentence = f'Instrument {name} ({price = }) {violation}\n{explanation}\n\n'
+        sentence = f'Instrument {name} ({price = :.2f}) {violation}\n{explanation}\n\n'
 
         sentences.append(sentence)
     except Exception as e:
