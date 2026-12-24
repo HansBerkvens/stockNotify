@@ -8,6 +8,9 @@ logging.basicConfig(level=logging.INFO, format="%(name)s:%(levelname)s:%(asctime
 stocks = [s for s in STOCKS if '.DE' in s.ticker]
 sentences = []
 for s in STOCKS:
+    if s.ignore:
+        continue
+        
     try:
         price = yf.Ticker(s.ticker).history(period=f'1d', auto_adjust=False)['Close'].item()
         logging.info(f'{s.ticker} = {price:.2f}')
