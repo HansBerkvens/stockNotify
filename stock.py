@@ -42,8 +42,8 @@ STOCKS = [
 
     ################################################################################ De Giro
     Stock('SY7D.DE', 'Global X Europe 50', 14.4, 15.0, '12% div - monthly payout.\nhttps://divvydiary.com/en/global-x-euro-stoxx-50-covered-call-ucits-dis-etf-IE000SAXJ1M1'),
-    Stock('QYLE.DE', 'Global X Nasdaq 100', 14.4, 15.0, '12% div - monthly payout.\nhttps://divvydiary.com/en/global-x-nasdaq-100-covered-call-ucits-dis-etf-IE00BM8R0J59', ignore=True),
-    Stock('XY7D.DE', 'Global X S&P 500', 13.2, 14.1, '10% div - monthly payout.\nhttps://divvydiary.com/en/global-x-s-and-p-500-covered-call-ucits-etf-IE0002L5QB31'),
+    Stock('QYLE.DE', 'Global X Nasdaq 100', 14.4, 15.0, '12% div - monthly payout.\nhttps://divvydiary.com/en/global-x-nasdaq-100-covered-call-ucits-dis-etf-IE00BM8R0J59'),
+    Stock('XY7D.DE', 'Global X S&P 500', 13.2, 14.1, '10% div - monthly payout.\nhttps://divvydiary.com/en/global-x-s-and-p-500-covered-call-ucits-etf-IE0002L5QB31', ignore=True),
 
     ################################################################################ Scalable
     Stock('GOOG', 'Google', 270, None, 'Google will always bounce back from a dip.'),
